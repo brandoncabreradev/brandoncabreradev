@@ -1,4 +1,4 @@
-<h1 align="center">Hola 👋 Soy Brandon Cabrera</h1>
+<h1 align="center">Hola! Soy Brandon Cabrera</h1>
 <h3 align="center">Full Stack Developer | Node.js • NestJS • Vue • React</h3>
 
 <p align="center">
